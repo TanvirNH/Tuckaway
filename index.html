@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tuckaway — Privacy &amp; Support</title>
+<meta name="description" content="Privacy policy and support for Tuckaway, a lightweight macOS menu-bar icon manager." />
+<meta name="theme-color" content="#0b0b0d" />
+<meta property="og:title" content="Tuckaway — Privacy &amp; Support" />
+<meta property="og:description" content="Privacy policy and support for Tuckaway, a lightweight macOS menu-bar icon manager." />
+<meta property="og:type" content="website" />
+<style>
+  :root {
+    --bg: #0b0b0d;
+    --ink: rgba(255, 255, 255, 0.92);
+    --ink-soft: rgba(255, 255, 255, 0.58);
+    --ink-faint: rgba(255, 255, 255, 0.38);
+    --line: rgba(255, 255, 255, 0.10);
+    --glass: rgba(255, 255, 255, 0.04);
+    --glass-strong: rgba(255, 255, 255, 0.07);
+    --radius: 16px;
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    color: var(--ink);
+    background:
+      radial-gradient(120% 80% at 50% -10%, rgba(255,255,255,0.06), transparent 60%),
+      var(--bg);
+    background-attachment: fixed;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 96px 24px 120px;
+  }
+
+  /* ---------- Header / hero ---------- */
+  .hero { text-align: center; margin-bottom: 72px; }
+
+  .mark {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 28px;
+    border-radius: 20px;
+    background:
+      linear-gradient(160deg, rgba(255,255,255,0.10), rgba(255,255,255,0.02)),
+      #131316;
+    border: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.08);
+  }
+
+  .mark svg { display: block; }
+
+  h1 {
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+
+  .tagline {
+    margin-top: 12px;
+    color: var(--ink-soft);
+    font-size: 16px;
+  }
+
+  /* ---------- Cards ---------- */
+  .card {
+    background: var(--glass);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 32px;
+    margin-bottom: 24px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.05);
+  }
+
+  .card h2 {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--ink-faint);
+    margin-bottom: 18px;
+  }
+
+  .card p { color: var(--ink-soft); margin-bottom: 14px; font-size: 15px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card strong { color: var(--ink); font-weight: 500; }
+
+  ul.points { list-style: none; }
+  ul.points li {
+    position: relative;
+    padding-left: 26px;
+    color: var(--ink-soft);
+    margin-bottom: 12px;
+    font-size: 15px;
+  }
+  ul.points li:last-child { margin-bottom: 0; }
+  ul.points li::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 11px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--ink-faint);
+  }
+
+  /* ---------- Support CTA ---------- */
+  .support {
+    text-align: center;
+    padding: 44px 32px;
+  }
+  .support h2 { color: var(--ink-faint); }
+  .support p { max-width: 420px; margin: 0 auto 26px; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-family: var(--sans);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: #0b0b0d;
+    background: linear-gradient(180deg, #ffffff, #e9e9ec);
+    border: none;
+    border-radius: 999px;
+    padding: 12px 22px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.6);
+  }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.6); }
+  .btn:active { transform: translateY(0); opacity: 0.9; }
+  .btn svg { display: block; }
+
+  a.btn:focus-visible,
+  footer a:focus-visible {
+    outline: 1px solid var(--ink-soft);
+    outline-offset: 3px;
+  }
+
+  /* ---------- FAQ ---------- */
+  details {
+    border-bottom: 1px solid var(--line);
+  }
+  details:last-child { border-bottom: none; }
+  summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 18px 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--ink);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+";
+    color: var(--ink-faint);
+    font-size: 18px;
+    font-weight: 400;
+    transition: transform 0.2s ease;
+  }
+  details[open] summary::after { content: "–"; }
+  details .answer {
+    padding: 0 0 20px;
+    color: var(--ink-soft);
+    font-size: 15px;
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    text-align: center;
+    margin-top: 64px;
+    color: var(--ink-faint);
+    font-size: 13px;
+  }
+  footer a { color: var(--ink-soft); text-decoration: none; }
+  footer a:hover { color: var(--ink); }
+  .dot { margin: 0 10px; opacity: 0.4; }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="mark" aria-hidden="true">
+        <!-- monochrome chevron glyph, the only luminous element -->
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+          <rect x="6" y="9" width="7" height="7" rx="1.6" fill="rgba(255,255,255,0.30)"/>
+          <rect x="6" y="18" width="7" height="7" rx="1.6" fill="rgba(255,255,255,0.18)"/>
+          <path d="M19 10.5 L25.5 17 L19 23.5" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h1>Tuckaway</h1>
+      <p class="tagline">Privacy &amp; Support</p>
+    </header>
+
+    <section class="card">
+      <h2>Privacy</h2>
+      <p><strong>Tuckaway collects nothing.</strong> It is a menu-bar utility that runs entirely on your Mac. There are no accounts, no analytics, no trackers, and no servers we operate.</p>
+      <ul class="points">
+        <li>No personal data is collected, stored, or transmitted.</li>
+        <li>No usage analytics or telemetry of any kind.</li>
+        <li>Your preferences live only in your local <span style="font-family:var(--mono);font-size:13px;">UserDefaults</span> on this device.</li>
+        <li>Tuckaway runs in the macOS App Sandbox and makes no network connections.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>What Tuckaway does</h2>
+      <p>Tuckaway hides and reveals the icons in your menu bar so it stays calm and uncluttered. Everything it touches — your layout, shortcut, and delay settings — is kept on your machine and never leaves it.</p>
+    </section>
+
+    <section class="card support">
+      <h2>Support</h2>
+      <p>Questions, bug reports, or feedback? Reach out and a human will get back to you.</p>
+      <a class="btn" href="mailto:tanvir4talk+appsupport@gmail.com?subject=Tuckaway%20Support">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <rect x="1.5" y="3" width="13" height="10" rx="2" stroke="#0b0b0d" stroke-width="1.4"/>
+          <path d="M2.5 4.5 L8 8.5 L13.5 4.5" stroke="#0b0b0d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Contact Support
+      </a>
+    </section>
+
+    <section class="card">
+      <h2>FAQ</h2>
+      <details>
+        <summary>Where did my hidden icons go?</summary>
+        <div class="answer">They're tucked just off the left edge of your menu bar. Click Tuckaway's chevron again to bring them back, or hover it if you've enabled Reveal on hover.</div>
+      </details>
+      <details>
+        <summary>How do I change the toggle shortcut?</summary>
+        <div class="answer">Open Tuckaway's Preferences and click the shortcut field, then press your new key combination. The default is ⌃⌥H.</div>
+      </details>
+      <details>
+        <summary>Does Tuckaway collect any data?</summary>
+        <div class="answer">No. Tuckaway has no analytics, no accounts, and makes no network connections. Everything stays on your Mac.</div>
+      </details>
+      <details>
+        <summary>Is there a free version?</summary>
+        <div class="answer">Tuckaway is a single upfront purchase — every feature is included, with no in-app purchases or subscriptions.</div>
+      </details>
+    </section>
+
+    <footer>
+      <span>© 2026 Tuckaway</span>
+      <span class="dot">·</span>
+      <a href="mailto:tanvir4talk+appsupport@gmail.com?subject=Tuckaway%20Support">Support</a>
+    </footer>
+  </main>
+</body>
+</html>
